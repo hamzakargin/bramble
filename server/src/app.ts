@@ -6,11 +6,21 @@ import messageRoutes from "./routes/messageRoutes";
 import { clerkMiddleware } from "@clerk/express";
 import { errorHandler } from "./middleware/errorHandler";
 import path from "path";
-
+import cors from "cors";
 const app = express();
 
+const allowedOrigins = [
+  "https://localhost:8081",
+  "https://localhost:5173",
+  process.env.FRONTEND_URL!,
+].filter(Boolean);
+app.use(
+  cors({
+    origin: allowedOrigins,
+    credentials: true,
+  }),
+);
 app.use(express.json());
-
 app.use(clerkMiddleware());
 
 app.get("/health", (req, res) => {
