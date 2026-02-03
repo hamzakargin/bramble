@@ -90,7 +90,6 @@ const ChatDetailScreen = () => {
           sendTyping(chatId, false);
         }, 2000);
       } else {
-        // text cleared, stop typing
         if (typingTimeoutRef.current) {
           clearTimeout(typingTimeoutRef.current);
         }
