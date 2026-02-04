@@ -1,7 +1,7 @@
 <h1 align="center">🫐 Bramble</h1>
 
 <p align="center">
-  <img src="web/public/brambleSs.png" alt="Bramble Chat App" width="800"/>
+  <img src="web/public/brambleSs.png" alt="Bramble Chat App"/>
 </p>
 
 Production-grade, full-stack real-time messaging platform with native mobile apps and web client. Built on a custom WebSocket infrastructure without third-party real-time services.
